@@ -20,7 +20,7 @@ Het doel van de aansluiting tussen NLCS en andere informatiemodellen is het uitw
 2. De beheerder de minimale dataset voor revisie kan specificeren in de gebruikte "talen": de beheertaal IMBOR/GWSW/.. en ontwerptaal NLCS.
 3. Het project na uitvoering revisiegegevens kan opleveren aan de beheerder op basis van een minimale dataset.  
 
-Voor deze uitwisselmomenten ziin transformaties en validaties tussen beheerdata in GIS, ontwerp- en bouwgegevens in CAD én inmetingen nodig, omdat elk type softwarepakket eigen uitwisselformaten kent en beperkingen ken in het soort data dat kan worden ingelezen. Dit gebeurt nu vaak met eigen scripts van de geo-afdeling, en zou collectief ontwikkeld kunnen worden voor korte termijn oplossingen. 
+Voor deze uitwisselmomenten zijn transformaties en validaties tussen beheerdata in GIS, ontwerp- en bouwgegevens in CAD én inmetingen nodig, omdat elk type softwarepakket eigen uitwisselformaten kent en beperkingen ken in het soort data dat kan worden ingelezen. Dit gebeurt nu vaak met eigen scripts van de geo-afdeling, en zou collectief ontwikkeld kunnen worden voor korte termijn oplossingen. 
 
 **Korte termijn oplossing**<br>
 In de verkenning is onderzocht of een korte termijn tussenoplossing nodig is voor de aansluiting tussen NLCS en IMBOR, vooruitlopend op de architectuur van samenhangende standaarden op lange termijn. Op korte termijn is elk van de varianten van de alignments geschikt voor de beschreven uitwisselingen. Er is nog wel kennis nodig vanuit verschillende vakgebieden om NLCS en IMBOR correct te matchen, er zitten nu nog veel open vragen in de vergelijking.
