@@ -210,6 +210,16 @@ Het Informatiemodel ontwikkeld voor objectgerichte geografische informatie in de
     Zie ook <a href="https://www.digigo.nu/standaarden/nlcs/" target="_blank">deze website</a>.
   </dd>
 
+<dt><dfn data-lt="NLCS Tekenstandaard">NLCS Tekenstandaard</dfn></dt>
+<dd>
+De NLCS Tekenstandaard zorgt voor meer eenheid in het tekenwerk, waardoor de organisaties makkelijker samenwerken. De tekenstandaard bevat afspraken over het tekenen van tweedimensionale ontwerptekeningen, bijvoorbeeld over metadata in objecten, het tekenblad, en de ordening en visualisatie van objecten in lagen. De NLCS Tekenstandaard wordt breed toegepast in grond-, weg- en waterbouw, zowel publiek als privaat.
+</dd>
+
+<dt><dfn data-lt="NLCS Objectstandaard">NLCS Objectstandaard</dfn></dt>
+<dd>
+De NLCS Objectstandaard zorgt voor eenduidige objectinformatie, waarbij de objectinformatie gecombineerd kan worden met BIM-, GIS- of CAD-modellen en gestandaardiseerde 2D-tekeningen, en gebruikt kan worden voor werkprocessen als calculatie, werkvoorbereiding en inkoop. Ook kan de objectinformatie voor het beheer en onderhoud van de assets beter worden geleverd; hiervoor wordt aangesloten op beheerstandaarden als <a>IMBOR</a> en <a>GWSW</a>. De NLCS Objectstandaard is gebaseerd op de NEN 2660-2, waardoor de sectorbrede ontwikkeling naar federatief datadelen in de gebouwde omgeving ondersteund wordt.
+</dd>
+
 <dt><dfn data-lt="Minimale dataset">Minimale dataset</dfn></dt>
   <dd>Een minimale dataset is de kleinst mogelijke verzameling gegevens (dataspecificatie) die nodig is om de gegevens van een bepaald proces of informatieproduct vast te leggen. 
     Zie ook <a href="https://begrippen.crow.nl/ombk/nl/page/?uri=https%3A%2F%2Fdata.crow.nl%2Ftech-term%2Fterm%2FTT004" target="_blank">begrippen.crow.nl</a>.

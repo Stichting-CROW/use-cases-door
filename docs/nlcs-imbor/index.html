@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset='utf-8'>
+  <meta content="text/html; charset=utf-8" http-equiv="content-type">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- Pas hier de titel van het document aan -->
+  <title>Aansluiten NLCS op IMBOR/GWSW</title>
+  <script src="config.js" class="remove"></script>
+  <script src='https://cdn.jsdelivr.net/gh/stichting-crow/respec@latest/builds/respec-stichting-crow.js' async class='remove'></script>
+  <style>
+@media ( prefers-reduced-motion: no-preference ) {
+  @keyframes animateheader {
+    0% { background-color: unset; }
+    20%   { background-color: #ffff0020; }
+    100% { background-color: unset; }
+  }
+}
+
+:target {
+  animation: animateheader 1s ease-in-out ;
+}
+.toc-labeled>li li {
+  margin-left: 0;
+  list-style: disc;
+  margin-left: 1rem;
+}
+:not(li)>.toc-labeled {
+  margin-left: 0;
+}
+.toc-labeled {
+  font-size: 0.9rem;
+  line-height: inherit;
+}
+
+/* Filterbare bijlagetabellen */
+.nlcs-tabelblok { margin: 1em 0; }
+.nlcs-tabelblok .filter-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.nlcs-tabelblok .nlcs-filter { flex: 1 1 260px; max-width: 360px; padding: 8px 12px; border: 1px solid #c7ccd6; border-radius: 6px; font-size: 14px; font-family: "Segoe UI", Arial, sans-serif; }
+.nlcs-tabelblok .filter-count { color: #555; font-size: 13px; font-family: "Segoe UI", Arial, sans-serif; white-space: nowrap; }
+.nlcs-tabelblok .tabel-scroll { max-height: 540px; overflow: auto; border: 1px solid #d7dbe3; border-radius: 8px; }
+.nlcs-tabelblok table { border-collapse: collapse; width: 100%; font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; }
+.nlcs-tabelblok thead th { position: sticky; top: 0; background: #007e84; color: #fff; text-align: left; padding: 10px 12px; font-weight: 600; z-index: 1; }
+.nlcs-tabelblok tbody td { padding: 7px 12px; border-top: 1px solid #e5e8ee; vertical-align: top; }
+.nlcs-tabelblok tbody tr:nth-child(even) { background: #f5f8fb; }
+
+/* Taxonomieboom (directe IMBOR/GWSW-koppelingen) */
+.tax-legend { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; color: #555; margin-bottom: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.tax-boom { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; line-height: 1.6; }
+.tax-boom ul { list-style: none; margin: 0; padding-left: 20px; }
+.tax-boom > ul { padding-left: 0; }
+.tax-boom ul ul { border-left: 1px solid #d2d7e0; margin-left: 7px; padding-left: 15px; }
+.tax-boom li { padding: 1px 0; }
+.tax-boom summary { cursor: pointer; }
+.tax-boom summary:hover { color: #007e84; }
+.tax-boom summary .label { font-weight: 600; }
+.tax-boom .leaf { list-style: none; }
+.chip { display: inline-block; font-size: 11px; font-weight: 700; color: #fff; border-radius: 4px; padding: 1px 6px; margin-left: 7px; vertical-align: middle; letter-spacing: .02em; }
+.chip.gwsw { background: #007e84; }
+.chip.imbor { background: #005a9c; }
+</style>
+</head>
+
+<body>
+  <!-- abstract: samenvatting en doel van het document. -->
+  <section id="abstract" data-format="markdown" data-include="hoofdstukken/samenvatting.md"></section>
+  <!-- section: elke sectie staat in de map hoofdstukken/. -->
+  <section data-format="markdown" data-include="hoofdstukken/1.md"></section>
+  <section data-format="markdown" data-include="hoofdstukken/2.md"></section>
+  <section data-format="markdown" data-include="hoofdstukken/3.md"></section>
+  <section data-format="markdown" data-include="hoofdstukken/4.md"></section>
+  <section data-format="markdown" data-include="hoofdstukken/5.md"></section>
+  <section data-format="markdown" data-include="hoofdstukken/6.md"></section>
+  <!-- eigen begrippenlijst -->
+  <section data-format="markdown" data-include="hoofdstukken/begrippen.md"></section>
+  <!-- bijlagen -->
+  <section class="appendix" data-format="markdown" data-include="hoofdstukken/bijlage-a.md"></section>
+  <section class="appendix" data-format="markdown" data-include="hoofdstukken/bijlage-b.md"></section>
+<section class="appendix" data-format="markdown" data-include="hoofdstukken/bijlage-c.md"></section>
+  <section id="index"></section>
+</body>
+
+</html>

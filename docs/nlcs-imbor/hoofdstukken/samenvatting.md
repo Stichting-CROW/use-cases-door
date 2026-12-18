@@ -1,0 +1,1 @@
+Dit document beschrijft hoe de aansluiting van de Nederlandse CAD-standaard (NLCS) op de beheerstandaarden <a>IMBOR</a> en <a>GWSW</a> is ontwikkeld, en hoe deze verschilt van de mapping van PDOK Thema Stedelijk Water op de NLCS 5.0 bekend als de "GWSW-mapping".
