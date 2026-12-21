@@ -77,7 +77,7 @@ function indexOfRequirements(config) {
 
 var respecConfig = {
   // => https://github.com/stichting-crow/respec/wiki
-  specStatus: "DRAFT",
+  specStatus: "DOC",
   pubDomain: "use-cases-door",
   shortName: "otl-imbor",
   license: "CC-BY",
