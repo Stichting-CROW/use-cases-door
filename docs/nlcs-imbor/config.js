@@ -111,7 +111,7 @@ var respecConfig = {
   pubDomain: "use-cases-door",
   shortName: "nlcs-imbor",
   license: "CC-BY",
-  subtitle: "Harmonisatie van ontwerp- en beheerstandaarden",
+  subtitle: "2026: Hoofdgroep RIoleringen van NLCS",
   lint: { "no-unused-dfns": false },
   editors: [
     {
