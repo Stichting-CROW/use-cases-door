@@ -91,12 +91,10 @@ var respecConfig = {
   ],
    authors: [
      {
-      name: "Vragen: Rakesh Kalpoe",
-      company: "Provincie Zuid-Holland",
+      name: "Provincie Zuid-Holland"
     },
         {
-      name: "Antwoorden: Rik",
-      company: "CROW",
+      name: "Stichting CROW"
     },
   ],
   github: "https://github.com/Stichting-CROW/use-cases-door",
